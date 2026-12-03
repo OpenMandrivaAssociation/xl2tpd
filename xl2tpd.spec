@@ -4,7 +4,7 @@ Version:	1.3.20
 Release:	1
 License:	GPLv2+
 Group:		Networking/Other
-Url:		https://github.com/xelerance/xl2tpd/
+Url:		https://github.com/xelerance/xl2tpd
 Source0:	https://github.com/xelerance/xl2tpd/archive/v%{version}/%{name}-%{version}.tar.gz
 Source1:	%{name}.service
 Source2:	%{name}.tmpfiles
